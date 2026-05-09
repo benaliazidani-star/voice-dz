@@ -1,5 +1,4 @@
 // ملف: netlify/functions/generate.js
-const fetch = require('node-fetch'); // نستخدم require في بيئة Netlify الافتراضية
 
 exports.handler = async (event, context) => {
     // السماح فقط بطلبات POST
